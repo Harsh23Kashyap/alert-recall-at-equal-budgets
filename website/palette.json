@@ -1,0 +1,184 @@
+{
+ "pairs": [
+  {
+   "name": "light primary text on sheet",
+   "fg": "#1b1e22",
+   "bg": "#fbfbf9",
+   "kind": "text"
+  },
+  {
+   "name": "light primary text on desk",
+   "fg": "#1b1e22",
+   "bg": "#eef0ec",
+   "kind": "text"
+  },
+  {
+   "name": "light secondary text on sheet",
+   "fg": "#454a52",
+   "bg": "#fbfbf9",
+   "kind": "text"
+  },
+  {
+   "name": "light secondary text on desk",
+   "fg": "#454a52",
+   "bg": "#eef0ec",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on sheet",
+   "fg": "#5c626b",
+   "bg": "#fbfbf9",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on desk",
+   "fg": "#5c626b",
+   "bg": "#eef0ec",
+   "kind": "text"
+  },
+  {
+   "name": "light primary text on window band",
+   "fg": "#1b1e22",
+   "bg": "#f4f670",
+   "kind": "text"
+  },
+  {
+   "name": "light button and stamp ink on highlighter",
+   "fg": "#1b1e22",
+   "bg": "#eef200",
+   "kind": "text"
+  },
+  {
+   "name": "light CenAlert tick and bracket ends on sheet",
+   "fg": "#1b1e22",
+   "bg": "#fbfbf9",
+   "kind": "ui"
+  },
+  {
+   "name": "light trace line on sheet",
+   "fg": "#454a52",
+   "bg": "#fbfbf9",
+   "kind": "ui"
+  },
+  {
+   "name": "light trace line on window band",
+   "fg": "#454a52",
+   "bg": "#f4f670",
+   "kind": "ui"
+  },
+  {
+   "name": "light control mark outline on sheet",
+   "fg": "#5c626b",
+   "bg": "#fbfbf9",
+   "kind": "ui"
+  },
+  {
+   "name": "light focus ring on sheet",
+   "fg": "#1b1e22",
+   "bg": "#fbfbf9",
+   "kind": "ui"
+  },
+  {
+   "name": "light focus ring on desk",
+   "fg": "#1b1e22",
+   "bg": "#eef0ec",
+   "kind": "ui"
+  },
+  {
+   "name": "light control border on sheet",
+   "fg": "#5c626b",
+   "bg": "#fbfbf9",
+   "kind": "ui"
+  },
+  {
+   "name": "dark primary text on sheet",
+   "fg": "#eceded",
+   "bg": "#1b1e22",
+   "kind": "text"
+  },
+  {
+   "name": "dark primary text on desk",
+   "fg": "#eceded",
+   "bg": "#131518",
+   "kind": "text"
+  },
+  {
+   "name": "dark secondary text on sheet",
+   "fg": "#c3c7cc",
+   "bg": "#1b1e22",
+   "kind": "text"
+  },
+  {
+   "name": "dark secondary text on desk",
+   "fg": "#c3c7cc",
+   "bg": "#131518",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on sheet",
+   "fg": "#9ba1a9",
+   "bg": "#1b1e22",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on desk",
+   "fg": "#9ba1a9",
+   "bg": "#131518",
+   "kind": "text"
+  },
+  {
+   "name": "dark primary text on window band",
+   "fg": "#eceded",
+   "bg": "#494d1b",
+   "kind": "text"
+  },
+  {
+   "name": "dark button and stamp ink on highlighter",
+   "fg": "#1b1e22",
+   "bg": "#eef200",
+   "kind": "text"
+  },
+  {
+   "name": "dark CenAlert tick and bracket ends on sheet",
+   "fg": "#eceded",
+   "bg": "#1b1e22",
+   "kind": "ui"
+  },
+  {
+   "name": "dark trace line on sheet",
+   "fg": "#c3c7cc",
+   "bg": "#1b1e22",
+   "kind": "ui"
+  },
+  {
+   "name": "dark trace line on window band",
+   "fg": "#c3c7cc",
+   "bg": "#494d1b",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control mark outline on sheet",
+   "fg": "#9ba1a9",
+   "bg": "#1b1e22",
+   "kind": "ui"
+  },
+  {
+   "name": "dark focus ring on sheet",
+   "fg": "#eceded",
+   "bg": "#1b1e22",
+   "kind": "ui"
+  },
+  {
+   "name": "dark focus ring on desk",
+   "fg": "#eceded",
+   "bg": "#131518",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control border on sheet",
+   "fg": "#9ba1a9",
+   "bg": "#1b1e22",
+   "kind": "ui"
+  }
+ ]
+}

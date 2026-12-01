@@ -1,0 +1,26 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-01T12:43:42+0530",
+ "files": {
+  "PROTOCOL.md": "a9acd2bdb26afcc536425e8013ed020d2b7a1b4e4d9bd4f460ae035b26106947",
+  "environment/inputs.sha256": "14dfb5b1f991cca88f6636369fdb6609dc4001a4d9dbc59d1b927f118c1ec982",
+  "environment/pyproject.toml": "14b6b8dbb8425932e3adbce8539bfeec72b48d7518ce7a3f0e755ac97b8a45d7",
+  "environment/requirements.lock.txt": "b7d7d9b0a284e6093bb7349ee387b5eb686cba716613427292733d95c94033c1",
+  "environment/uv.lock": "16b06974614fa62057aea05a196dd90e33340c1808ff6f2f9a0365c3d3cdbee0",
+  "scripts/fetch_inputs.py": "89a87dd2becc01ecbda2dd9ff5569bc88b8060cfd100fab2c842bbd53365d505",
+  "scripts/pin_inputs.py": "bd7ed664d624183e444b079ca641695f71e43550cf8390e290465dc8aa999221",
+  "scripts/power_check_dev.py": "f5ceecfc3e8704721d09a63a1c17791193e1048bac3b9dcd21b52456f8ea2f17",
+  "scripts/run_baseline_dev.py": "89797ab2419110e16290df3325e58afd18ed22998700ad70c63010880667f91f",
+  "scripts/run_extension.py": "4b8ea8f214ca691c184d5e5b3b9f75086e6e77c1e406935dfcd3df1082af9e4a",
+  "src/cenrecall/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/cenrecall/analysis.py": "10f7ff801740a8c15e4b19b52f04042c6cc1c4d6e730fd02a73c2fa826fc6bf4",
+  "src/cenrecall/detect_one.py": "3e1242853b0b0f19debb1fe1a63d9d44ab15d4e37bc5283623e1f5e8f4cd43a6",
+  "src/cenrecall/fidelity.py": "24046d162a67b678a4148c4ba92451e4015fd080ef347b9592df97fd2ad68857",
+  "src/cenrecall/inputs.py": "d7def2e2fc88c8f87c39e5d107cf95f4684c9bfc76853da3eba1671cc6cf82f5",
+  "src/cenrecall/plain.py": "74f0cddf9961acb02b514763e66e513561e800b28231664e6750069d7bda7f7d",
+  "src/cenrecall/recall.py": "85db1dc659b8751dc783aa81dad6949d1521962134060fbe19ca14ae136e2024",
+  "tests/test_guards.py": "8f75f35d66d57f3f98ad7b37a776fc9deace681ea7e43e9fef482802ddf3d20a",
+  "tests/test_plain.py": "a0caf5c07b2e9dced8c5bc1ff9c2498e6a5f1b12fa833b401e024e19a6e441ac",
+  "tests/test_recall.py": "6f19d65836d1c260808b6b48c5cb74772bd544a5dd71bbc4f6e1f0620aeecfd6"
+ }
+}

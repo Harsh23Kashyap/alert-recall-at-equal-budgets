@@ -1,0 +1,51 @@
+{
+ "countries": 69,
+ "countries_with_events": 69,
+ "events": 371,
+ "cenalert_alerts": 758,
+ "control_alerts": 698,
+ "cenalert_hits": 136,
+ "control_hits": 119,
+ "cenalert_recall": 0.3665768194070081,
+ "control_recall": 0.32075471698113206,
+ "recall_difference": 0.04582210242587601,
+ "difference_ci95": [
+  0.015772249683300626,
+  0.07719472522365514
+ ],
+ "cenalert_only": 22,
+ "control_only": 5,
+ "mcnemar_exact_p": 0.0015137195587158203,
+ "discordant_rate": 0.07277628032345014,
+ "cenalert_chance_hits_expected": 14.601955963522473,
+ "control_chance_hits_expected": 13.745487343757725,
+ "cenalert_null_p": 9.999000099990002e-05,
+ "control_null_p": 9.999000099990002e-05,
+ "cenalert_null_95th": 23.0,
+ "control_null_95th": 22.0,
+ "cenalert_hits_1day": 98,
+ "control_hits_1day": 91,
+ "cenalert_alerts_near_event": 114,
+ "control_alerts_near_event": 105,
+ "margin": 0.07,
+ "discordant_floor": 10,
+ "seed": 20261201,
+ "boot_draws": 10000,
+ "null_draws": 10000,
+ "decision": "CenAlert higher",
+ "sparse_countries": 44,
+ "sparse_events": 148,
+ "sparse_difference": 0.05405405405405406,
+ "sparse_difference_ci95": [
+  0.015148667122351335,
+  0.0967741935483871
+ ],
+ "dense_countries": 25,
+ "dense_events": 223,
+ "dense_difference": 0.04035874439461883,
+ "dense_difference_ci95": [
+  0.0,
+  0.08583690987124463
+ ],
+ "failed_countries": []
+}

@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>CenAlert at equal alert budgets: an independent check</title>
+  <meta name="description" content="Do CenAlert's alerts find more community-reported censorship events than a plain trailing Z-score that raises as many alerts? A check run on the paper's own artifact, with an event desk for the evidence.">
+  <meta name="color-scheme" content="light dark">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <main id="main">
+    <section class="hero" aria-labelledby="question">
+      <div class="hero-text">
+        <p class="kicker">An independent check of CenAlert (IEEE S&amp;P 2026), run on the paper's own artifact</p>
+        <h1 id="question">Do CenAlert's alerts find more reported censorship events than a plain Z-score that raises as many alerts?</h1>
+        <div class="claim lead">
+          <p data-claim="C1">CenAlert's alerts started within 6 days of 136 of 371 community-reported censorship events in 69 countries, against 119 for a plain trailing Z-score: 4.6 percentage points more (95% interval 1.6 to 7.7); the Z-score was given CenAlert's alert count in each country as its budget and reached it in 60 of the 69 (698 alerts against CenAlert's 758).</p>
+          <p class="label">Evidence: clean rerun</p>
+        </div>
+        <div class="claim">
+          <p data-claim="C2">CenAlert recalled 136 of 371 events (36.7%) and the plain trailing Z-score 119 of 371 (32.1%).</p>
+          <p class="label">Evidence: clean rerun</p>
+        </div>
+        <p class="actions"><a class="button primary" href="#desk">Open the event desk</a></p>
+      </div>
+      <section class="sheet example" aria-labelledby="example-title">
+        <h2 id="example-title" class="sheet-title">Saved example: one of the 22 events found only by CenAlert</h2>
+        <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+        <div id="error" hidden>
+          <p>The saved results could not be loaded. Check the connection, then try again.</p>
+          <button id="retry" type="button" class="button">Retry</button>
+        </div>
+        <div id="example-body"></div>
+      </section>
+    </section>
+
+    <section class="scope" aria-labelledby="scope-title">
+      <h2 id="scope-title">What this page covers</h2>
+      <dl class="pair-list">
+        <dt>Replicated</dt>
+        <dd>The shipped CenAlert detector on a development slice of three countries, checked against the paper's per-country spike counts and the authors' own list of top spike dates.</dd>
+        <dt>Extended and measured</dt>
+        <dd>CenAlert against a plain trailing Z-score given the same alert count in each country, scored on the community-reported events shipped with the artifact, under a protocol sealed before either ran.</dd>
+        <dt>The application</dt>
+        <dd>The event desk below. Pick a country and one of its reported events, read the report and what each detector did inside its window, compare it with a second event, and download a case sheet that a bundled checker re-derives from the result files.</dd>
+      </dl>
+    </section>
+
+    <div class="halves">
+      <section class="sheet half" aria-labelledby="paper-title">
+        <h2 id="paper-title">The paper</h2>
+        <p class="byline">Ortwein, Ablove, Huremagic, Chang, Fortuna and Ensafi, "CenAlert: Amplifying User Voices to Rally Censorship Investigation", IEEE S&amp;P 2026.</p>
+
+        <h3>What CenAlert set out to do</h3>
+        <p>CenAlert watches daily Google search interest in the Virtual Private Network topic, country by country, and raises an alert when interest jumps. People reach for VPNs when a service is blocked, so a jump can point investigators to censorship, including events the community trackers have not listed.</p>
+
+        <h3>The method in plain terms</h3>
+        <p>Each day is scored against a trailing window of earlier days, as a Z-score. CenAlert adds steps for sparse series: it leaves zero days out of the window, hands windows that are mostly zeros to Croston's method, switches between two thresholds depending on whether the window looks normal, and replaces a spike's days with imputed values in later windows, so a spike does not lift its own baseline. The parameters are tuned per country. A spike counts as explained when its start lies within 6 days of the start of a community-reported event; the authors checked the rest by hand.</p>
+
+        <h3>What the paper reports, not replayed here</h3>
+        <div class="claim">
+          <p data-claim="C18">The paper (IEEE S&amp;P 2026) reports 191 of 269 selected spikes as explainable, 153 of them as censorship events and 68 of those not reported by the community sources; this package did not replay the manual checks behind these totals.</p>
+          <p class="label">Evidence: unrun</p>
+        </div>
+
+        <h3>What the paper leaves untested</h3>
+        <p>The paper picks its detector by agreement with other tuned detectors, not by how many known events it finds, and it runs no plain detector at the same alert volume. It also gives no chance floor: how many events a window this wide would catch with alerts on random dates.</p>
+
+        <h3>Replayed: the development slice</h3>
+        <div class="claim">
+          <p data-claim="C13">On a development slice kept out of the evaluation (Azerbaijan, Kazakhstan and Turkmenistan), the replay of the shipped detector gave the paper's Figure 6 spike counts for Azerbaijan (2) and Kazakhstan (20) and 7 of 7 of the authors' top-100 spike dates in these three countries.</p>
+          <p class="label">Evidence: actual local execution</p>
+        </div>
+        <p>Those three countries were then kept out of the comparison in our extension.</p>
+      </section>
+
+      <section class="sheet half" aria-labelledby="ours-title">
+        <h2 id="ours-title">Our extension</h2>
+        <p>The question: when both detectors raise the same number of alerts in each country, which one has an alert start near more independently reported censorship events? The protocol, the code and the input hashes were sealed before either detector ran on the evaluation countries.</p>
+
+        <h3>Inputs and the matching rule</h3>
+        <div class="claim">
+          <p data-claim="C20">Both detectors read the artifact's stitched daily Google Trends series for the Virtual Private Network topic, 2011 to 2024 (5,114 days per country), with the authors' selected parameters for 72 countries, minus the 3 development countries.</p>
+          <p class="label">Evidence: locally frozen</p>
+        </div>
+        <div class="claim">
+          <p data-claim="C16">An event counts as found when an alert starts within 6 days of it, scored against the 399 community reports shipped with the artifact (371 of them eligible); the authors' manual entries are left out, and a date match shows timing, not cause.</p>
+          <p class="label">Evidence: locally frozen</p>
+        </div>
+
+        <h3>The control: a plain trailing Z-score</h3>
+        <div class="claim">
+          <p data-claim="C17">The control keeps zero days and has no Croston routing, normality switch, winsorizing or imputation, and it picks its alerts with hindsight over 14 years, while CenAlert decides day by day.</p>
+          <p class="label">Evidence: locally frozen</p>
+        </div>
+
+        <h3>Paired recall, all 69 countries</h3>
+        <div class="claim">
+          <p data-claim="C3">22 events were found only by CenAlert, 5 only by the control, 114 by both and 230 by neither, so the paired difference is (22 - 5) / 371 = 0.0458, with a 95% country-bootstrap interval of 0.0158 to 0.0772 from 10,000 draws.</p>
+          <p class="label">Evidence: clean rerun</p>
+        </div>
+        <div class="claim">
+          <p data-claim="C4">Under the decision rule fixed before the run, the result is "CenAlert higher": 27 discordant events clear the floor of 10, CenAlert's 136 recalled events clear a chance expectation of 14.6 (p = 1/10,001), and the interval's lower bound is above 0.</p>
+          <p class="label">Evidence: clean rerun</p>
+        </div>
+
+        <h3>The size the protocol predicted</h3>
+        <div class="claim">
+          <p data-claim="C5">The prediction was a gain of at least 6.2 percentage points; the estimate of 4.6 points falls short, though an interval reaching 7.7 does not rule 6.2 out.</p>
+          <p class="label">Evidence: clean rerun</p>
+        </div>
+
+        <h3>Where the equal alert budget did not hold</h3>
+        <div class="claim">
+          <p data-claim="C9">In 9 of 69 countries the control had fewer qualifying alert runs than CenAlert's count, so it raised 698 alerts in all against CenAlert's 758, 60 fewer.</p>
+          <p class="label">Evidence: clean rerun</p>
+        </div>
+
+      </section>
+    </div>
+
+    <section class="measures" aria-labelledby="measures-title">
+      <h2 id="measures-title">More from the extension run</h2>
+      <div class="stack-grid">
+        <section class="sheet card" aria-labelledby="m-mcnemar">
+          <h3 id="m-mcnemar">Exact McNemar test, ignoring clustering</h3>
+          <div class="claim"><p data-claim="C6">Exact McNemar p = 0.0015 on 22 against 5, a test that ignores clustering by country.</p><p class="label">Evidence: clean rerun</p></div>
+        </section>
+        <section class="sheet card" aria-labelledby="m-1day">
+          <h3 id="m-1day">Within 1 day of the event start</h3>
+          <div class="claim"><p data-claim="C7">Within 1 day of the event start, CenAlert found 98 of 371 events and the control 91.</p><p class="label">Evidence: clean rerun</p></div>
+        </section>
+        <section class="sheet card" aria-labelledby="m-share">
+          <h3 id="m-share">Share of all alerts near a community event</h3>
+          <div class="claim"><p data-claim="C8">Both detectors placed 15.0% of their alerts within 6 days of a community event (CenAlert 114 of 758, control 105 of 698); this covers every alert against community reports only, unlike the paper's count over 269 selected spikes, where spikes with no community match were also checked by hand.</p><p class="label">Evidence: clean rerun</p></div>
+        </section>
+        <section class="sheet card" aria-labelledby="m-sparse">
+          <h3 id="m-sparse">Sparse and dense countries</h3>
+          <div class="claim"><p data-claim="C11">Sparse countries (44 countries, 148 events) show a gain of 5.4 points (interval 1.5 to 9.7) and dense countries (25 countries, 223 events) 4.0 points (interval 0.0 to 8.6); the protocol reports the two subsets without testing one against the other.</p><p class="label">Evidence: clean rerun</p></div>
+        </section>
+        <section class="sheet card wide" aria-labelledby="m-posthoc">
+          <h3 id="m-posthoc">Post-hoc counts, no test</h3>
+          <div class="claim"><p data-claim="C10">In the 60 countries where both detectors raised the same 562 alerts, CenAlert recalled 106 of 322 events and the control 92, a post-hoc count with no test.</p><p class="label">Evidence: actual local execution</p></div>
+          <div class="claim"><p data-claim="C12">6 of the 22 events found only by CenAlert are in Venezuela; without Venezuela the gain is 3.3 points (16 against 5 of 330 events), a post-hoc count with no test.</p><p class="label">Evidence: actual local execution</p></div>
+        </section>
+        <section class="sheet card wide" aria-labelledby="m-checks">
+          <h3 id="m-checks">Checks behind the numbers</h3>
+          <div class="claim"><p data-claim="C14">A separately written validator recomputed every count and the decision from the raw outputs: 45 of 45 checks passed and 11 of 11 planted corruptions were rejected.</p><p class="label">Evidence: separately implemented local validation</p></div>
+          <div class="claim"><p data-claim="C15">A clean rerun in a fresh environment reproduced all 69 spike files and the three result tables byte for byte.</p><p class="label">Evidence: clean rerun</p></div>
+        </section>
+        <section class="sheet card" aria-labelledby="m-unrun">
+          <h3 id="m-unrun">Not run</h3>
+          <div class="claim"><p data-claim="C19">Not run: ablations of the zero-day and winsorizing rules, a sweep of the matching window from 0 to 14 days, an alert-budget curve, a replay of the tuning, and Figure 2, Appendix A.1 and Section 7 of the paper, whose inputs are not shipped.</p><p class="label">Evidence: unrun</p></div>
+        </section>
+      </div>
+    </section>
+
+    <section class="desk" id="desk" aria-labelledby="desk-title">
+      <h2 id="desk-title">Event desk: 371 reported events in 69 countries</h2>
+      <p class="desk-intro">Pick a country, then one of its reported events. The sheet shows the community report, the country's daily search interest around it with the matching window marked, and what each detector did inside that window.</p>
+      <div id="app" hidden>
+        <div class="desk-grid">
+          <div class="desk-side">
+            <label class="field-label" for="country">Country</label>
+            <select id="country"></select>
+            <fieldset class="filters">
+              <legend class="field-label">Show events</legend>
+              <div id="filters" class="filter-row"></div>
+            </fieldset>
+            <p id="list-note" class="muted"></p>
+            <ul id="events" class="event-list" aria-label="Reported events in the selected country"></ul>
+            <div class="walk">
+              <p class="field-label">Walk-through</p>
+              <div id="walk-controls" class="walk-row">
+                <button id="play" type="button" class="button">Play this country's events</button>
+                <button id="pause" type="button" class="button" disabled>Pause</button>
+                <button id="reset" type="button" class="button" disabled>Reset</button>
+              </div>
+              <p id="reduced-note" class="muted" hidden>Reduced motion is on, so the walk-through is off; step through the events with the list instead.</p>
+              <p id="playstate" class="muted" aria-live="polite">Walk-through not started</p>
+            </div>
+          </div>
+          <article class="sheet evidence" aria-labelledby="event-title">
+            <h3 id="event-title" class="sheet-title">Selected event</h3>
+            <p id="verdict" class="verdict"></p>
+            <div class="scroll-region trace-region" role="region" aria-label="Search-interest trace around the selected event" tabindex="0">
+              <div id="trace"></div>
+            </div>
+            <p class="legend muted">Step line: daily search interest in the Virtual Private Network topic, Google Trends units. Yellow band: the matching window. Ink ticks: CenAlert alert starts. The sealed run records the plain Z-score's verdict for each event but not its alert dates, so it has no ticks.</p>
+            <h4>The report</h4>
+            <dl id="event-facts" class="pair-list facts"></dl>
+            <h4>Inside the window</h4>
+            <dl id="window-facts" class="pair-list facts"></dl>
+            <h4 id="country-title">The country</h4>
+            <dl id="country-facts" class="pair-list facts"></dl>
+          </article>
+        </div>
+        <section class="compare sheet" aria-labelledby="compare-title">
+          <h3 id="compare-title" class="sheet-title">Compare with a second event</h3>
+          <label class="field-label" for="compare">Second event</label>
+          <select id="compare"></select>
+          <div class="scroll-region" role="region" aria-label="Comparison of the two events" tabindex="0">
+            <table id="compare-table"></table>
+          </div>
+          <div class="export-row">
+            <button id="export" type="button" class="button primary">Download case sheet</button>
+            <p class="muted">A JSON file with both events, the data hash, the package version and the claims it relies on. <code>python3 website/tools/check_export.py &lt;file&gt;</code> re-derives each verdict from the result files and accepts or rejects it.</p>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="notes" aria-labelledby="notes-title">
+      <h2 id="notes-title">Details</h2>
+      <details>
+        <summary>How the event desk works</summary>
+        <div class="body">
+          <p>Each reported event is a row of the community list shipped with the artifact. Its window runs from 6 days before the report's start date to 6 days after. An event counts as found by a detector when one of that detector's alert starts in the same country falls inside the window; the verdicts come from the sealed run's event table and CenAlert's alert starts from its spike files.</p>
+          <p>The plain Z-score's alert dates were not written by the sealed run, so the desk shows its verdict per event and its counts per country, never its dates. Country names come from the browser's region names; the codes are the artifact's.</p>
+          <p>The case sheet repeats the selected and compared events with their verdicts, CenAlert's alert starts inside each window and the report fields. The checker reads the same result files and fails if any of them disagree, if the data hash differs from the site's data file, or if a claim id is not in the claims file.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Methods and limits</summary>
+        <div class="body">
+          <ul>
+            <li>The endpoint scores against one incomplete list, the community reports shipped with the artifact (Access Now, Internet Society Pulse, OONI and NetBlocks), without the authors' manual entries. A date match shows timing, not cause.</li>
+            <li>The gain rests on the 27 events where the detectors disagree, and 6 of the 22 events found only by CenAlert are in Venezuela.</li>
+            <li>The comparison is between whole detectors, so it cannot say which of CenAlert's steps produce the gain; the ablations that could are unrun.</li>
+            <li>The control has one advantage and one handicap: it picks its alerts with hindsight, and it raised fewer alerts than CenAlert in some countries.</li>
+            <li>The share of alerts near a community event is not comparable with the paper's explainable-spike count: different denominators, and no manual checks here.</li>
+            <li>The run and the clean rerun both used one laptop; nothing here is fresh reproduced on another machine.</li>
+          </ul>
+        </div>
+      </details>
+      <details>
+        <summary>Evidence files and labels</summary>
+        <div class="body">
+          <ul>
+            <li><code>PROTOCOL.md</code> and <code>results/freeze.json</code>: the sealed question, endpoint, control and decision rule.</li>
+            <li><code>results/extension/summary.json</code>, <code>countries.json</code>, <code>events.json</code> and <code>spikes/</code>: the run's outputs, which this page projects.</li>
+            <li><code>results/extension-validation.json</code>: the separately written validator's checks and planted corruptions.</li>
+            <li><code>results/rerun.json</code>: the clean rerun's comparison.</li>
+            <li><code>results/posthoc-descriptive.json</code>: the post-hoc counts, outside the protocol.</li>
+          </ul>
+          <p>Labels: clean rerun (ran here, recomputed by the validator and matched byte for byte by a rerun in a fresh environment), actual local execution (ran here once), separately implemented local validation, locally frozen (fixed in the sealed protocol), unrun (not done).</p>
+        </div>
+      </details>
+      <details>
+        <summary>How to rerun</summary>
+        <div class="body">
+          <p>From the package folder, with neither <code>results/extension</code> nor <code>results/extension-run.json</code> present (the runner refuses to overwrite them):</p>
+          <pre><code>uv python install 3.12
+cd environment &amp;&amp; uv sync --frozen --python 3.12 &amp;&amp; cd ..
+environment/.venv/bin/python scripts/fetch_inputs.py
+environment/.venv/bin/python scripts/run_extension.py</code></pre>
+          <p><code>scripts/run_extension.py</code> imports <code>prt.integrity</code> (the seal check and the run receipts) from <code>../../toolkit</code>, two folders above the package. The public repository does not include that toolkit, so without it the run stops at the import.</p>
+          <p>Then <code>environment/.venv/bin/python validate/validate_extension.py</code> recomputes the counts, and <code>npm ci &amp;&amp; npm run build</code> in <code>website/</code> rebuilds this page from the results.</p>
+        </div>
+      </details>
+      <details>
+        <summary>Sources and licenses</summary>
+        <div class="body">
+          <ul>
+            <li>Paper: Ortwein, Ablove, Huremagic, Chang, Fortuna and Ensafi, "CenAlert: Amplifying User Voices to Rally Censorship Investigation", IEEE S&amp;P 2026, <a href="https://censoredplanet.org/papers/cenalert.pdf">censoredplanet.org/papers/cenalert.pdf</a>. Read, not redistributed.</li>
+            <li>Artifact: <a href="https://github.com/censoredplanet/cenalert-paper">github.com/censoredplanet/cenalert-paper</a> at commit 0d15bb2f, GPL-3.0. The search-interest values, the community report fields and the links on this page are excerpts of its files and keep that license.</li>
+            <li>Community sources named in the reports: Access Now, Internet Society Pulse, OONI and NetBlocks.</li>
+            <li>Type: Chivo and Chivo Mono by Omnibus-Type, SIL Open Font License (OFL-1.1), served from this site with their license files.</li>
+            <li>Design review method: Unslop by Damir Sokolovsky, CC-BY-4.0.</li>
+          </ul>
+        </div>
+      </details>
+    </section>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of CenAlert: Amplifying User Voices to Rally Censorship Investigation (IEEE S&amp;P 2026); not affiliated with or endorsed by its authors.</p>
+  </footer>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

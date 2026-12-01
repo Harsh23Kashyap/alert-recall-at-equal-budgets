@@ -1,0 +1,72 @@
+{
+  "paper": {
+    "title": "CenAlert: Amplifying User Voices to Rally Censorship Investigation",
+    "version": "IEEE S&P 2026 version hosted by the lab (19 pages, includes the Appendix B meta-review); downloaded 2026-12-01; no arXiv version found; DOI not verified",
+    "url": "https://censoredplanet.org/papers/cenalert.pdf",
+    "pdf_sha256": "1e771a3fc911ecb9a22f0f03d6a32ef37dbec5fcff2d0967a1eac4ff9e8a5926"
+  },
+  "pages_total": 19,
+  "pages_read": 19,
+  "figures_total": 7,
+  "figures_inspected": [
+    "Figure 1, page 4: system overview (inputs, aggregating and stitching, anomaly detection with sliding window, anomaly ranking, community verification), viewed as a rendered page image",
+    "Figure 2, page 8: log mean absolute error between successive stitched series versus number of aggregated downloads (2 to 45), boxplots, viewed as an image",
+    "Figure 3, page 9: log impact of spikes detected 2018 to 2024 colored Verified, Other, Unverified, with labelled events, viewed as an image",
+    "Figure 4, page 10: three notable spikes (India 2020, Ethiopia 2023, Turkiye 2024) with series, smoothed series, anomaly start, threshold and impact area, viewed as an image",
+    "Figure 5, page 11: all 20 detected spikes in Russia, one panel each with cause labels, viewed as an image",
+    "Figure 6, page 12: cumulative impact factor per country for the nine restrictive countries, split into community known, manually verified, other and unknown, with per-country counts, viewed as a 220 dpi crop",
+    "Figure 7, page 17: spikes per year and countries with spikes per year, 2011 to 2024, viewed as an image"
+  ],
+  "tables_inspected": [
+    "Table 1, page 8: algorithm agreement and anomaly rates",
+    "Table 2, page 12: spike volume by region over five intervals ending 2024-12-31",
+    "Table 3, page 17: data quality of five circumvention-related topics",
+    "Table 4, page 18: subset of the 100 highest-impact spikes"
+  ],
+  "code": {
+    "repo": "https://github.com/censoredplanet/cenalert-paper",
+    "commit": "0d15bb2f4959da60e15be30906d2ba6a85779eeb",
+    "license": "GPL-3.0 (LICENSE file read)",
+    "files_read": [
+      {"path": "README.md", "lines": 204},
+      {"path": "requirements.txt", "lines": 40},
+      {"path": "cenalert/__init__.py", "lines": 0},
+      {"path": "cenalert/run.py", "lines": 69},
+      {"path": "cenalert/stitch_windows.py", "lines": 76},
+      {"path": "cenalert/tune_parameters.py", "lines": 137},
+      {"path": "cenalert/select_parameters.py", "lines": 85},
+      {"path": "cenalert/lib/__init__.py", "lines": 0},
+      {"path": "cenalert/lib/detection.py", "lines": 342},
+      {"path": "cenalert/lib/event_match.py", "lines": 34},
+      {"path": "cenalert/lib/stitching.py", "lines": 145},
+      {"path": "scripts/run.sh", "lines": 30},
+      {"path": "scripts/select_parameters.sh", "lines": 10},
+      {"path": "scripts/tune_parameters.sh", "lines": 20},
+      {"path": "events/scripts/getAccessNowEvents.sh", "lines": 38},
+      {"path": "events/scripts/getPulseEvents.sh", "lines": 31},
+      {"path": "events/scripts/merge_event_lists.py", "lines": 15},
+      {"path": "events/scripts/split_events_by_country.py", "lines": 21}
+    ]
+  },
+  "excluded": [
+    {"path": "series/012t0g/*.csv (76 files)", "reason": "data, not code; format checked on RU.csv only (header date,value; 5,114 daily rows)"},
+    {"path": "raw_data/sample0 to sample4 (1,605 files)", "reason": "raw Google Trends downloads for one country, used only by the stitching demo; not opened"},
+    {"path": "parameters/chebyshev_selected/*.json (73 files)", "reason": "data; RU.json read (5 values), others not opened"},
+    {"path": "parameters/chebyshev_tuning/*.json (77 files)", "reason": "Pareto-front data; not opened"},
+    {"path": "events/by_country/*.csv (76 files), events/sources/*.csv, events/custom/*.csv", "reason": "event-list data; header and first rows of events/by_country/RU.csv read, others not opened"},
+    {"path": "auxiliary_data/top_100_impact_events.csv and four PNG screenshots", "reason": "data and dashboard screenshots; to be read when replaying the reported counts"},
+    {"path": "LICENSE", "reason": "standard GPL-3.0 text; header read to identify the license"},
+    {"path": "https://github.com/censoredplanet/cenalert at dacb5eab4ead4842ca78e2f25c1d45739acd4ddb (22 files)", "reason": "dashboard implementation, not the one evaluated in the paper; only LICENSE read (GPL-3.0)"}
+  ],
+  "open_questions": [
+    "The paper says parameter tuning ran for 5,000 iterations per country; tune_parameters.py passes ('n_eval', 5000) to pymoo NSGA-II, which is 5,000 evaluations, not 5,000 generations.",
+    "tune_parameters.py imports pymoo, but requirements.txt does not list it, so tuning cannot run from the pinned environment as shipped.",
+    "The Z-score mean and standard deviation (np.std, population form) are computed over the previous w non-zero values only; the paper states the non-zero rule only for the intermittency test. How many detected spikes depend on excluding zero days?",
+    "detection.py winsorizes the window at the top 5 percent when the previous day was lumpy or intermittent; the paper does not mention this step.",
+    "4 of the 76 series (ER, KP, LR, ME) have no selected parameters; Table 3 reports 72 countries with non-zero data for the VPN topic. Are these 4 series all zeros? Both parameter folders also contain a file named data.json that matches no country code.",
+    "The headline counts (269 spikes examined, 191 explainable, 153 censorship, 68 newly verified) rest on manual verification. Can the shipped event lists (events/custom/All.csv split by country) reproduce them by date matching alone with the shipped parameters?",
+    "scripts/run.sh passes --parameters <dir>/<country> with no extension, while the README example uses parameters/chebyshev_selected/RU.pkl and the shipped files are JSON that must first be converted to pickle.",
+    "The control-topic series (Appendix A.1) and the 16 Free-country series (Section 7), both stitched from 25 downloads, are not in the repository, so those results cannot be replayed from it.",
+    "Figure 2 (error versus number of downloads) cannot be replayed: the repository ships raw downloads for one country only (5 samples), not the 45 used per country."
+  ]
+}

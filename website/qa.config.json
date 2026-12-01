@@ -1,0 +1,147 @@
+{
+ "base": "/",
+ "readySelector": "#app[data-ready]",
+ "retrySelector": "#retry",
+ "errorSelector": "#error",
+ "storageKeys": [
+  "study-010-desk"
+ ],
+ "steps": [
+  {
+   "name": "pick Turkey",
+   "actions": [
+    {
+     "select": [
+      "#country",
+      "TR"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#country-title",
+      "\\(TR\\)"
+     ]
+    },
+    {
+     "text": [
+      "#event-title",
+      "report starting"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "select Turkey 2016-07-15",
+   "actions": [
+    {
+     "click": "#events button[data-event='TR-2016-07-15']"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#verdict",
+      "Found only by CenAlert"
+     ]
+    },
+    {
+     "text": [
+      "#window-facts",
+      "2016-07-09 to 2016-07-21"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "filter Turkey to events found by neither",
+   "actions": [
+    {
+     "click": "#filters button[data-filter='neither']"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#verdict",
+      "Found by neither detector"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "compare with Venezuela 2019-02-16",
+   "actions": [
+    {
+     "select": [
+      "#compare",
+      "VE-2019-02-16"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#compare-table",
+      "2019-02-16"
+     ]
+    },
+    {
+     "text": [
+      "#compare-table",
+      "Found only by CenAlert"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "open methods and limits",
+   "actions": [
+    {
+     "click": ".notes details:nth-of-type(2) summary"
+    }
+   ],
+   "expect": [
+    {
+     "visible": ".notes details:nth-of-type(2) .body"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "reducedExpect": [
+   {
+    "hidden": "#play"
+   },
+   {
+    "visible": "#reduced-note"
+   }
+  ],
+  "play": "#play",
+  "pausedExpect": [
+   {
+    "text": [
+     "#playstate",
+     "paused"
+    ]
+   }
+  ]
+ },
+ "colorSchemes": [
+  "dark"
+ ],
+ "export": {
+  "before": [
+   {
+    "select": [
+     "#compare",
+     "TR-2016-07-15"
+    ]
+   }
+  ],
+  "trigger": "#export",
+  "checker": "python3 website/tools/check_export.py {file}"
+ },
+ "minTabStops": 10
+}

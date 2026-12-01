@@ -1,0 +1,2 @@
+# Structural numbers only: the Python version in the rerun command
+3.12

@@ -1,0 +1,81 @@
+{
+ "label": "post-hoc descriptive, not in PROTOCOL.md, no test",
+ "inputs": [
+  "results/extension/countries.json",
+  "results/extension/events.json"
+ ],
+ "all": {
+  "events": 371,
+  "cenalert_only": 22,
+  "control_only": 5,
+  "both": 114,
+  "neither": 230,
+  "difference": 0.04582210242587601
+ },
+ "shortfall_countries": [
+  "DZ",
+  "ES",
+  "ET",
+  "HK",
+  "IR",
+  "KG",
+  "NP",
+  "UG",
+  "VN"
+ ],
+ "equal_budget": {
+  "countries": 60,
+  "cenalert_alerts": 562,
+  "control_alerts": 562,
+  "cenalert_alerts_near_event": 88,
+  "control_alerts_near_event": 84,
+  "cenalert_hits": 106,
+  "control_hits": 92,
+  "events": 322,
+  "cenalert_only": 19,
+  "control_only": 5,
+  "both": 87,
+  "neither": 211,
+  "difference": 0.043478260869565216
+ },
+ "shortfall": {
+  "countries": 9,
+  "cenalert_alerts": 196,
+  "control_alerts": 136,
+  "cenalert_alerts_near_event": 26,
+  "control_alerts_near_event": 21,
+  "cenalert_hits": 30,
+  "control_hits": 27,
+  "events": 49,
+  "cenalert_only": 3,
+  "control_only": 0,
+  "both": 27,
+  "neither": 19,
+  "difference": 0.061224489795918366
+ },
+ "discordant_countries": 15,
+ "cenalert_only_by_country": {
+  "VE": 6,
+  "JO": 2,
+  "RU": 2,
+  "SN": 2,
+  "BD": 1,
+  "CU": 1,
+  "ET": 1,
+  "LK": 1,
+  "PK": 1,
+  "TR": 1,
+  "UG": 1,
+  "VN": 1,
+  "YE": 1,
+  "ZM": 1
+ },
+ "without_VE": {
+  "events": 330,
+  "cenalert_only": 16,
+  "control_only": 5,
+  "both": 110,
+  "neither": 199,
+  "difference": 0.03333333333333333
+ }
+}

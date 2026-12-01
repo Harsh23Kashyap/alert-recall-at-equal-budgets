@@ -1,0 +1,2228 @@
+[
+ {
+  "country": "AE",
+  "event_start": "2016-10-28",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "AF",
+  "event_start": "2022-10-17",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "AM",
+  "event_start": "2022-09-13",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "BD",
+  "event_start": "2018-11-21",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "BD",
+  "event_start": "2021-03-26",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "BD",
+  "event_start": "2022-11-05",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "BD",
+  "event_start": "2024-01-06",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "BD",
+  "event_start": "2024-07-16",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "BD",
+  "event_start": "2024-08-04",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "BF",
+  "event_start": "2022-01-10",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "BI",
+  "event_start": "2020-05-20",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "BJ",
+  "event_start": "2019-04-27",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "BJ",
+  "event_start": "2019-05-01",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "BR",
+  "event_start": "2015-12-17",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "BR",
+  "event_start": "2016-05-02",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "BR",
+  "event_start": "2016-07-19",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "BR",
+  "event_start": "2022-03-18",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "BR",
+  "event_start": "2023-04-26",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "BR",
+  "event_start": "2024-08-31",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "BY",
+  "event_start": "2016-12-01",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "BY",
+  "event_start": "2020-06-19",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "BY",
+  "event_start": "2020-08-09",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "BY",
+  "event_start": "2020-08-13",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "BY",
+  "event_start": "2020-08-22",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "CD",
+  "event_start": "2016-12-18",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "CD",
+  "event_start": "2017-08-07",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "CM",
+  "event_start": "2017-09-30",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "CM",
+  "event_start": "2018-10-20",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "CN",
+  "event_start": "2016-11-10",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "CN",
+  "event_start": "2017-07-11",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "CN",
+  "event_start": "2019-04-25",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "CN",
+  "event_start": "2019-05-20",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "CN",
+  "event_start": "2021-03-16",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "CN",
+  "event_start": "2021-12-03",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "CN",
+  "event_start": "2023-06-22",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "CN",
+  "event_start": "2023-07-07",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "CU",
+  "event_start": "2019-02-24",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "CU",
+  "event_start": "2020-11-27",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "CU",
+  "event_start": "2020-12-10",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "CU",
+  "event_start": "2021-07-11",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "DZ",
+  "event_start": "2016-06-19",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "DZ",
+  "event_start": "2018-06-21",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "DZ",
+  "event_start": "2019-02-21",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "DZ",
+  "event_start": "2019-06-15",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "DZ",
+  "event_start": "2019-08-08",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "DZ",
+  "event_start": "2020-09-12",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "DZ",
+  "event_start": "2022-06-13",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "DZ",
+  "event_start": "2023-06-11",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "EC",
+  "event_start": "2019-10-06",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "EC",
+  "event_start": "2020-06-11",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "EG",
+  "event_start": "2016-01-05",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "EG",
+  "event_start": "2016-08-27",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "EG",
+  "event_start": "2016-10-02",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "EG",
+  "event_start": "2016-10-25",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "EG",
+  "event_start": "2016-12-17",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "EG",
+  "event_start": "2016-12-19",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "EG",
+  "event_start": "2017-05-24",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "EG",
+  "event_start": "2019-04-09",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "EG",
+  "event_start": "2019-04-15",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "EG",
+  "event_start": "2019-04-18",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "EG",
+  "event_start": "2019-09-22",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "EG",
+  "event_start": "2020-10-22",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "EG",
+  "event_start": "2023-06-01",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ES",
+  "event_start": "2017-09-25",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ET",
+  "event_start": "2016-03-07",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ET",
+  "event_start": "2016-07-09",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "ET",
+  "event_start": "2016-07-11",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "ET",
+  "event_start": "2016-08-07",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "ET",
+  "event_start": "2017-12-12",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "ET",
+  "event_start": "2019-06-10",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ET",
+  "event_start": "2019-06-12",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ET",
+  "event_start": "2019-06-22",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "ET",
+  "event_start": "2019-06-27",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "ET",
+  "event_start": "2019-08-05",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ET",
+  "event_start": "2020-01-03",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ET",
+  "event_start": "2021-05-16",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "ET",
+  "event_start": "2021-11-08",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "ET",
+  "event_start": "2023-02-09",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "ET",
+  "event_start": "2023-08-02",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "GA",
+  "event_start": "2016-08-28",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "GA",
+  "event_start": "2019-01-07",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "GB",
+  "event_start": "2019-05-18",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "GN",
+  "event_start": "2020-03-21",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "GN",
+  "event_start": "2020-10-23",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "GN",
+  "event_start": "2023-05-17",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "GN",
+  "event_start": "2023-11-24",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "GQ",
+  "event_start": "2017-10-27",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "HK",
+  "event_start": "2021-01-06",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "HK",
+  "event_start": "2021-06-18",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "HK",
+  "event_start": "2021-09-28",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "HK",
+  "event_start": "2022-02-14",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ID",
+  "event_start": "2014-05-11",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ID",
+  "event_start": "2016-09-15",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ID",
+  "event_start": "2016-11-04",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ID",
+  "event_start": "2018-04-27",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ID",
+  "event_start": "2019-05-22",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "ID",
+  "event_start": "2022-07-29",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "ID",
+  "event_start": "2024-07-29",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2016-08-05",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2017-04-17",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2017-05-24",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2017-07-06",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2019-02-23",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2019-03-22",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2019-04-22",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "IN",
+  "event_start": "2019-04-24",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "IN",
+  "event_start": "2019-06-05",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2019-06-14",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2019-11-09",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2019-12-22",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2020-06-29",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "IN",
+  "event_start": "2021-09-07",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2021-10-27",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2022-06-17",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2023-02-06",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2023-02-08",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2023-04-02",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2023-04-06",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2023-04-13",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2023-05-01",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2023-07-27",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2023-07-29",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IN",
+  "event_start": "2023-08-22",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "IN",
+  "event_start": "2023-08-26",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "IN",
+  "event_start": "2023-10-27",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IQ",
+  "event_start": "2016-06-04",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IQ",
+  "event_start": "2018-07-14",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "IQ",
+  "event_start": "2019-10-02",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "IQ",
+  "event_start": "2019-10-25",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IQ",
+  "event_start": "2020-12-08",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IQ",
+  "event_start": "2023-02-05",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "IQ",
+  "event_start": "2023-02-07",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "IQ",
+  "event_start": "2023-02-09",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "IQ",
+  "event_start": "2023-02-11",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "IQ",
+  "event_start": "2023-02-13",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IQ",
+  "event_start": "2023-08-05",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "IR",
+  "event_start": "2017-04-28",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IR",
+  "event_start": "2017-05-12",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IR",
+  "event_start": "2017-12-30",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "IR",
+  "event_start": "2018-01-01",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "IR",
+  "event_start": "2020-03-02",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IR",
+  "event_start": "2021-01-25",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "IR",
+  "event_start": "2022-09-20",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "IR",
+  "event_start": "2022-09-22",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "IR",
+  "event_start": "2022-09-26",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "IT",
+  "event_start": "2020-05-20",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "JO",
+  "event_start": "2016-07-14",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "JO",
+  "event_start": "2018-11-30",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "JO",
+  "event_start": "2018-12-13",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "JO",
+  "event_start": "2018-12-20",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "JO",
+  "event_start": "2018-12-27",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "JO",
+  "event_start": "2019-01-03",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "JO",
+  "event_start": "2019-01-10",
+  "cenalert_hit": false,
+  "control_hit": true
+ },
+ {
+  "country": "JO",
+  "event_start": "2020-07-01",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "JO",
+  "event_start": "2020-07-29",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "JO",
+  "event_start": "2020-08-05",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "JO",
+  "event_start": "2020-08-09",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "JO",
+  "event_start": "2020-12-31",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "JO",
+  "event_start": "2021-03-15",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "JO",
+  "event_start": "2021-04-03",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "JO",
+  "event_start": "2021-06-24",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "JO",
+  "event_start": "2022-06-30",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "JO",
+  "event_start": "2022-12-16",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "JO",
+  "event_start": "2023-08-08",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "KE",
+  "event_start": "2023-11-08",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "KG",
+  "event_start": "2024-04-18",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "KH",
+  "event_start": "2018-07-27",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "KH",
+  "event_start": "2022-02-16",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "KH",
+  "event_start": "2023-02-13",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "KH",
+  "event_start": "2023-07-17",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "LB",
+  "event_start": "2019-05-24",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "LK",
+  "event_start": "2018-03-07",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "LK",
+  "event_start": "2019-04-21",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "LK",
+  "event_start": "2019-05-05",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "LK",
+  "event_start": "2019-05-13",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "LK",
+  "event_start": "2022-04-02",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "LY",
+  "event_start": "2016-07-19",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "MA",
+  "event_start": "2016-02-16",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ML",
+  "event_start": "2016-08-08",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ML",
+  "event_start": "2016-08-18",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ML",
+  "event_start": "2018-06-04",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ML",
+  "event_start": "2018-07-29",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ML",
+  "event_start": "2018-08-11",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ML",
+  "event_start": "2020-07-10",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "MM",
+  "event_start": "2014-07-03",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "MM",
+  "event_start": "2020-03-23",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "MM",
+  "event_start": "2021-02-02",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "MM",
+  "event_start": "2021-02-18",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "MM",
+  "event_start": "2021-05-25",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "MU",
+  "event_start": "2024-11-01",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "MY",
+  "event_start": "2016-02-16",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "MY",
+  "event_start": "2023-06-28",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "MY",
+  "event_start": "2024-04-17",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "NG",
+  "event_start": "2018-09-30",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "NG",
+  "event_start": "2021-06-04",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "NP",
+  "event_start": "2023-11-13",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "OM",
+  "event_start": "2021-03-14",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "OM",
+  "event_start": "2022-02-11",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "PH",
+  "event_start": "2022-06-17",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "PK",
+  "event_start": "2012-09-17",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "PK",
+  "event_start": "2014-03-05",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "PK",
+  "event_start": "2015-09-11",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "PK",
+  "event_start": "2016-01-12",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "PK",
+  "event_start": "2017-01-25",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "PK",
+  "event_start": "2017-09-28",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "PK",
+  "event_start": "2017-11-25",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "PK",
+  "event_start": "2018-06-03",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "PK",
+  "event_start": "2018-07-12",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "PK",
+  "event_start": "2018-10-28",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "PK",
+  "event_start": "2018-11-21",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "PK",
+  "event_start": "2019-05-31",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "PK",
+  "event_start": "2020-05-17",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "PK",
+  "event_start": "2021-04-16",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "PK",
+  "event_start": "2022-08-21",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "PK",
+  "event_start": "2022-09-06",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "PK",
+  "event_start": "2023-01-16",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "PK",
+  "event_start": "2023-02-01",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "PK",
+  "event_start": "2023-02-03",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "PK",
+  "event_start": "2023-05-09",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "PK",
+  "event_start": "2023-12-17",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "PK",
+  "event_start": "2024-01-26",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "QA",
+  "event_start": "2020-01-01",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2018-04-13",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "RU",
+  "event_start": "2020-03-02",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2021-03-10",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2021-07-21",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2021-09-17",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2021-12-01",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2021-12-08",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2022-02-07",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2022-02-23",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "RU",
+  "event_start": "2022-02-26",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "RU",
+  "event_start": "2022-02-28",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "RU",
+  "event_start": "2022-03-03",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "RU",
+  "event_start": "2022-03-10",
+  "cenalert_hit": false,
+  "control_hit": true
+ },
+ {
+  "country": "RU",
+  "event_start": "2022-03-13",
+  "cenalert_hit": false,
+  "control_hit": true
+ },
+ {
+  "country": "RU",
+  "event_start": "2022-03-16",
+  "cenalert_hit": false,
+  "control_hit": true
+ },
+ {
+  "country": "RU",
+  "event_start": "2022-03-21",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2022-04-17",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2022-04-22",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2022-05-19",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2022-06-01",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2022-06-03",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2022-07-29",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2022-08-06",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2022-10-01",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2022-12-05",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2023-01-23",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2023-01-27",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2023-02-01",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2023-02-07",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2023-02-17",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2023-05-31",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2024-08-02",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "RU",
+  "event_start": "2024-09-11",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2024-10-08",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2024-11-05",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "RU",
+  "event_start": "2024-12-13",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "SA",
+  "event_start": "2016-03-17",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "SA",
+  "event_start": "2017-02-09",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "SD",
+  "event_start": "2018-12-21",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "SD",
+  "event_start": "2019-04-07",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "SD",
+  "event_start": "2021-10-25",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "SN",
+  "event_start": "2021-03-04",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "SN",
+  "event_start": "2023-06-01",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "SN",
+  "event_start": "2023-06-05",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "SN",
+  "event_start": "2023-08-02",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "SO",
+  "event_start": "2017-11-13",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "SR",
+  "event_start": "2023-02-17",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "SS",
+  "event_start": "2017-07-17",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "SS",
+  "event_start": "2021-08-29",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "SZ",
+  "event_start": "2021-10-15",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "TD",
+  "event_start": "2016-04-09",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "TD",
+  "event_start": "2018-03-28",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "TD",
+  "event_start": "2020-07-22",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "TD",
+  "event_start": "2020-08-04",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "TG",
+  "event_start": "2020-02-21",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "TH",
+  "event_start": "2014-05-28",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "TH",
+  "event_start": "2020-10-16",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "TJ",
+  "event_start": "2019-04-23",
+  "cenalert_hit": false,
+  "control_hit": true
+ },
+ {
+  "country": "TJ",
+  "event_start": "2019-05-21",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "TJ",
+  "event_start": "2021-01-11",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "TN",
+  "event_start": "2022-03-30",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "TR",
+  "event_start": "2013-09-11",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "TR",
+  "event_start": "2016-06-28",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "TR",
+  "event_start": "2016-07-15",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "TR",
+  "event_start": "2016-08-25",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "TR",
+  "event_start": "2016-10-08",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "TR",
+  "event_start": "2016-12-19",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "TR",
+  "event_start": "2016-12-22",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "TR",
+  "event_start": "2017-04-29",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "TR",
+  "event_start": "2018-04-28",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "TR",
+  "event_start": "2019-10-11",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "TR",
+  "event_start": "2019-10-15",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "TR",
+  "event_start": "2020-02-27",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "TR",
+  "event_start": "2022-11-13",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "TR",
+  "event_start": "2023-02-08",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "TR",
+  "event_start": "2024-08-02",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "TR",
+  "event_start": "2024-10-08",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "TZ",
+  "event_start": "2020-10-26",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "TZ",
+  "event_start": "2023-02-07",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "TZ",
+  "event_start": "2023-03-21",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "TZ",
+  "event_start": "2023-04-19",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "TZ",
+  "event_start": "2023-05-05",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "TZ",
+  "event_start": "2023-08-13",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "TZ",
+  "event_start": "2024-08-30",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "UA",
+  "event_start": "2017-05-15",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "UA",
+  "event_start": "2022-07-23",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "UG",
+  "event_start": "2016-02-18",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "UG",
+  "event_start": "2016-05-11",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "UG",
+  "event_start": "2018-07-01",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "UG",
+  "event_start": "2018-07-06",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "UG",
+  "event_start": "2020-11-21",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "UG",
+  "event_start": "2021-01-09",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "UG",
+  "event_start": "2021-01-12",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "UZ",
+  "event_start": "2016-08-31",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "UZ",
+  "event_start": "2021-11-03",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2014-03-06",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2017-04-07",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2018-04-11",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2018-06-06",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2018-06-20",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2018-08-13",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-01-12",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-01-21",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-01-23",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-01-25",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-01-27",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-01-29",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-02-12",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-02-16",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-02-18",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-02-22",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-02-24",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-02-27",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-03-03",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-03-07",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-03-27",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-04-14",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-04-19",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-04-27",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-04-30",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-05-02",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-05-05",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-05-07",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-05-09",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-05-11",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-05-14",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-05-18",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-05-21",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-05-23",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-06-11",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-06-15",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-06-17",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-06-19",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2019-11-16",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2020-01-05",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VE",
+  "event_start": "2020-05-31",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "VN",
+  "event_start": "2016-05-14",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "VN",
+  "event_start": "2016-05-22",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "VN",
+  "event_start": "2020-02-16",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "YE",
+  "event_start": "2017-12-07",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "YE",
+  "event_start": "2019-03-11",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ZM",
+  "event_start": "2013-06-24",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ZM",
+  "event_start": "2013-07-16",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ZM",
+  "event_start": "2016-08-16",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ZM",
+  "event_start": "2021-08-12",
+  "cenalert_hit": true,
+  "control_hit": false
+ },
+ {
+  "country": "ZW",
+  "event_start": "2016-07-06",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "ZW",
+  "event_start": "2018-08-01",
+  "cenalert_hit": false,
+  "control_hit": false
+ },
+ {
+  "country": "ZW",
+  "event_start": "2019-01-15",
+  "cenalert_hit": true,
+  "control_hit": true
+ },
+ {
+  "country": "ZW",
+  "event_start": "2022-02-20",
+  "cenalert_hit": false,
+  "control_hit": false
+ }
+]

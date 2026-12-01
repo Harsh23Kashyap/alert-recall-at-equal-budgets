@@ -1,0 +1,629 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "results/extension/summary.json": "c96126bdb0557aedc43746fff7260591f0eff495650c383f8b6931fb997f58dd",
+  "results/extension/countries.json": "78fd0cc2c809f869b54637beffbf381d7ed172ff1783bdf35ab171f25d82e290",
+  "results/extension/events.json": "58d4ae67245f4c843d483bd8d19ead527553c4bf2dab0ec7643206a31af7556e",
+  "results/extension/progress.jsonl": "14669df8c34b4fffd9f6c6d540b5c924d217249273d05e3272cebab35873753b",
+  "results/extension-run.runner.json": "85b1e0de6223acdea8cc59ed57302651afa62e436092644c425f9f90b4a90232",
+  "results/extension-run.json": "6890a8cb73d7739d7b9de27fffff16c4a47d8a07c346b83174de81904fb9f3f2",
+  "results/freeze.json": "9fd74d9636c50a0db5da9bd1cc6ec5366598f673ef9719483de824f7d154ec77",
+  "PROTOCOL.md": "a9acd2bdb26afcc536425e8013ed020d2b7a1b4e4d9bd4f460ae035b26106947",
+  "environment/inputs.sha256": "14dfb5b1f991cca88f6636369fdb6609dc4001a4d9dbc59d1b927f118c1ec982",
+  "private/upstream/cenalert-paper-0d15bb2f4959da60e15be30906d2ba6a85779eeb/events/custom/Community.csv": "323b9926c52559de4827669f76a65e0c342a416e56ec38d1456b83362cb33e64",
+  "results/extension/spikes/AE.spikes.csv": "0435451a2a0031a5445e4d629a4639d4a23ed6e9a2cd3ca7b5c04b5a3e374433",
+  "results/extension/spikes/AF.spikes.csv": "e41aefe40bca84cf46edb91aa3db50a31844dac2be3544ade2df1300b8472555",
+  "results/extension/spikes/AM.spikes.csv": "52860b98bfda8f5d9b79d08a4fc5cbd9c94c4d015886f88212f9b2b66748a6de",
+  "results/extension/spikes/BD.spikes.csv": "a6c7676471d143ac36e9dcc172c8ddd02e1d0b128434c37d8bdc6ed2d3b69a28",
+  "results/extension/spikes/BF.spikes.csv": "28e16eca02124502514d8ec66618be26f2854d76c0c80b886a3079d0e44184bb",
+  "results/extension/spikes/BI.spikes.csv": "6d1f6ed16b366c63b8c71aa59b879b5e315bd71827104135718b9c1a10c2fbec",
+  "results/extension/spikes/BJ.spikes.csv": "b16b4fa297cfc99edcdaa1326dcd9b7a05d05e75e7af8d1a8ed3f1b4125d9605",
+  "results/extension/spikes/BR.spikes.csv": "cf7456a0f29a6e2ccf006056b1f3ba7da066caf846efe8bc559161cae17d5662",
+  "results/extension/spikes/BY.spikes.csv": "2a4b7ca60bd5aabf6ff62662072796d74e3e44b21f20e0070e791a6f23da301a",
+  "results/extension/spikes/CD.spikes.csv": "a3d94b98d4bd013203ca7a9782566c39467e6993cc7fce1433531e32feef9813",
+  "results/extension/spikes/CM.spikes.csv": "6693e0dd97b5ab4006916dbfd153b1fcc08bca3335c4ceb7fc557bc64fb27ace",
+  "results/extension/spikes/CN.spikes.csv": "6fe7028e86b79f7b23a9958962b98aef5c373023752e1df4d30961cfddfa0c49",
+  "results/extension/spikes/CU.spikes.csv": "0ffc7c03a5a2b7951e9e1322cf5e7d3f19af32f69c8e40b3a903bdd94b937ef6",
+  "results/extension/spikes/DZ.spikes.csv": "55e9515972d9f38a626636cbc3bb1d3c134b6efcda0eeaff7ace478b8a0d4182",
+  "results/extension/spikes/EC.spikes.csv": "d06e6573c7a71428a4dc5655b1cedb3f7f64e414c734aa7e1b1374bfc7a6987f",
+  "results/extension/spikes/EG.spikes.csv": "7648333266392100905f16aabbed0f8dbad0585e264f01bf7ac5360a08420fa4",
+  "results/extension/spikes/ES.spikes.csv": "3570dd876a3ebb020e160f9be5da5a190b3312c9d4f822a4d106591438f4d3f6",
+  "results/extension/spikes/ET.spikes.csv": "a59005f3cb44e8fc62f846ec270609bf5537c1944bbe04aba1e71f4c9353aabb",
+  "results/extension/spikes/GA.spikes.csv": "2af70e36aebf0477073e9d2eaf8f982a7f1bcf82bfbd10ed7c33b8222e76f451",
+  "results/extension/spikes/GB.spikes.csv": "a97003c86176818e8cacfee9ff612e352f1eb88b83268ee4ac17b302c87f49c6",
+  "results/extension/spikes/GN.spikes.csv": "7858b0dfc306ea2573b0432bfc08a6dfbfebada023790639f55bbe8a72325d18",
+  "results/extension/spikes/GQ.spikes.csv": "3367ddab029102aee8929a0fdcf1b59860d3b088e0aa8949e9a9b23939fa61ee",
+  "results/extension/spikes/HK.spikes.csv": "fcd65295cc91b69b7e7a52f0ed6d83f0dc120a1faae84a03639de43a8f5edb4e",
+  "results/extension/spikes/ID.spikes.csv": "f4c0a42a6f1bf51bc4edfacdb6988a1edf9792e3aef6308bc4c183e17c5a0915",
+  "results/extension/spikes/IN.spikes.csv": "4b6682a891fe1c37f1de1ac22be684c95a810f998655e399b59a810e7d7ccee8",
+  "results/extension/spikes/IQ.spikes.csv": "a4cff29c4a2c9e589eee6c58ef7fe9140603ce8f749bdec1413b9bfef8621bea",
+  "results/extension/spikes/IR.spikes.csv": "8f805ba62ae5cd5213cde992fd1df88580704b49abfe1655cfdf7710980cabed",
+  "results/extension/spikes/IT.spikes.csv": "4b3c410f47c66fc52654379a6fd9799b7e35add8dc1dc6dc4b2e100aa20bec4c",
+  "results/extension/spikes/JO.spikes.csv": "e3653f8a197f499a7e3884d7229b4e4279e822b501f5a70f5a9b70ed6053c0b9",
+  "results/extension/spikes/KE.spikes.csv": "2b713d57067bbed2bd76a784f0b0641e068dad4eda25f34d854a8dbbc3b5001c",
+  "results/extension/spikes/KG.spikes.csv": "8e251a86aa5c2306bbf7f812d74f8af1b9320524c222437d00271aec8e7252b6",
+  "results/extension/spikes/KH.spikes.csv": "06e3517845575dbb2953264dd75d3cd9ba148e5913e2ea4ab189fa9eb21b0e08",
+  "results/extension/spikes/LB.spikes.csv": "a7856ad7e9a0d3785be7282cb4305627db32a028aa153ce522bd829756adb000",
+  "results/extension/spikes/LK.spikes.csv": "4ec79ae94a64e812b211b69755bfb931fc9a0fd4e118d037e09cc7ea70d33918",
+  "results/extension/spikes/LY.spikes.csv": "cbe58a83de997592d2c6bf42bc69c2906c09829b9d6f88a7390dfb735305f91b",
+  "results/extension/spikes/MA.spikes.csv": "64424e735a81d079fbabb4b3fd94d121e1a9ba65196df5941cace6157150bb09",
+  "results/extension/spikes/ML.spikes.csv": "f699cabbb5e7c75de71a7bd705bdca68d23879a7dcae193f19e5a0de4215266d",
+  "results/extension/spikes/MM.spikes.csv": "cc80f5f53a54aab953560f3a1a8c716f831ff06b92a2601da8547bfbc654af7d",
+  "results/extension/spikes/MU.spikes.csv": "eeb4d0e6f6a27d05c21ae837e39a8502bb4fb8593ad0d0feb4704fa4c93a5800",
+  "results/extension/spikes/MY.spikes.csv": "ddaba0bb414e3143fa9c1317f8afa5b61954f58493a46a0de8ae251c68edb87f",
+  "results/extension/spikes/NG.spikes.csv": "2f425bdc422a2ee64b634b04e4066ba547eb7fa9a7b6435904470f193401dd34",
+  "results/extension/spikes/NP.spikes.csv": "1fa15f4e2e937c0a4b20093c61331687a4ac1b74e5765fa6a1176e7b13af6a52",
+  "results/extension/spikes/OM.spikes.csv": "f964f2158a920788a5d9eb25ad44c2fbeeb250ea9c53c256af17b25a4073c9eb",
+  "results/extension/spikes/PH.spikes.csv": "fa33d962675603bd09288640678257f653a14432f6d479721269d53450912935",
+  "results/extension/spikes/PK.spikes.csv": "18ed7e3514b4bc9c6305cb43c52bfbb031a9248ca727d0ce07c74a5c059e683e",
+  "results/extension/spikes/QA.spikes.csv": "7542fbac25d1bf08473d87bd94eb33c771c62b940945fbe5d26e90bb8ab5311c",
+  "results/extension/spikes/RU.spikes.csv": "f760e423938dc80c0be9be2a66a3b96155f21c665b24cd1ce8a02faef3110a90",
+  "results/extension/spikes/SA.spikes.csv": "e2ffbda0b668c4ab76c29f7d55f0aa9c1c13c76ce67ef528c02dc61c5018d568",
+  "results/extension/spikes/SD.spikes.csv": "bcf8f9992a010a22e9bf508cab89ee1015f7bc6625287522cb20c45bb458b034",
+  "results/extension/spikes/SN.spikes.csv": "540238fa5fb878769aeb106f7c9b6a265fd608b7cedeaea295dfa74e87268bdb",
+  "results/extension/spikes/SO.spikes.csv": "3f437d1b5ceec06d536791c3ddae1bc068aae30954cabef3350868e03ce24964",
+  "results/extension/spikes/SR.spikes.csv": "dbd4cbe8f9a4cc2510bb5fc8584732b41fa13276b4cc0536f52dc8fae58901e5",
+  "results/extension/spikes/SS.spikes.csv": "f34237f41cef99ef5063ed3bf73789816cdacab07430e68c76c8685a3dc81310",
+  "results/extension/spikes/SZ.spikes.csv": "3f20d0f5edbd3bce2d808a645c5dca82fe356e17353eac793c91444e30c5f984",
+  "results/extension/spikes/TD.spikes.csv": "cba15b800e0a4527330e4b304afa7ed6cbaf9d8c7543c841f5fb42ff096d0a5c",
+  "results/extension/spikes/TG.spikes.csv": "f57bca8858d8eabe1ccd23cbd486e53d5a7910c786ce7f3621e85b986776560b",
+  "results/extension/spikes/TH.spikes.csv": "d5bd4e300646f98f0c5497851dd148b9cf70f964e57fa217cd3f96775dd79ca1",
+  "results/extension/spikes/TJ.spikes.csv": "e66d09b60dd3343a1748ff466bcb4cb0ad8a2d829d6bc26e5f369f563a9ad110",
+  "results/extension/spikes/TN.spikes.csv": "be98bfaeb3cbd8ec7843924f889f3ac0df81bfef3c96c6584d367fb38c4a9484",
+  "results/extension/spikes/TR.spikes.csv": "128f6066c23d95cb7182d1b044687696c01ab334fc4405710e660a7b2437f8c3",
+  "results/extension/spikes/TZ.spikes.csv": "a2d2b79a122a336a353c52bdb784afd83747ace296a7cda12f7b7e36db6547f7",
+  "results/extension/spikes/UA.spikes.csv": "9dd5798af832f0441c3a8e954b3d2e1a0939385375b47265c8709a45b4ab96ab",
+  "results/extension/spikes/UG.spikes.csv": "0405c0828158985629202dd79cb60b533b7d9bb1f198d80aefa1a5f6e99b3f11",
+  "results/extension/spikes/UZ.spikes.csv": "1c47a10389111a55524521cd0d0a4ff1d9596acba909f49342c928c59f1c6f47",
+  "results/extension/spikes/VE.spikes.csv": "9593efd09eeb5deb69ffc0dd8a7fe572adb15b18efdff260e2315f07e0dc7935",
+  "results/extension/spikes/VN.spikes.csv": "4642e3b1ef5c88b548dd04ceab8f8c54b37433d579e80dfcdd18df2d09416329",
+  "results/extension/spikes/YE.spikes.csv": "ef4fe8bf2fc2f4d4d5cc4bacd9fa251847db03549decaffd8b50f784c674ea6e",
+  "results/extension/spikes/ZM.spikes.csv": "938e50641edd9e1fda3f40b1eb781a274fc488989d4a547e036481dc1bcf7e6e",
+  "results/extension/spikes/ZW.spikes.csv": "3cd0205ccf108378aa204f4803af967c04d3a45fdb570945bb1e80b842ed36b1",
+  "results/extension/receipts/AE.json.gz": "08421cbe02407e7ab4e54aed88be62a0a3f4e3808d77c127a08d1a0b95ccee88",
+  "results/extension/receipts/AF.json.gz": "ce1b59fcc3281d7f2a2f92ba8751a1aae2bf3f985f629cc70e6d00161556ff55",
+  "results/extension/receipts/AM.json.gz": "e9afbcd90b434e363d6f30bc240a4b683099f468b3d5630db4450fa9ea8730f8",
+  "results/extension/receipts/BD.json.gz": "dbaa3192c86f2b752651baeb06e0162d5a1af6aaab6d9600aa23cedc4a618699",
+  "results/extension/receipts/BF.json.gz": "20d786c0780ba7ad5f8a2e812a8a50cbd1dad5057abddec39674ff2d6f8c6ff4",
+  "results/extension/receipts/BI.json.gz": "d9a6c37fc10e89fb485a5035eb859fd7318ce3ea695f05abbe1d313ce2218b4f",
+  "results/extension/receipts/BJ.json.gz": "096e1c25688c35e9f277f983d4b2da2ba1d8648af211f9703c6f60de69b98d3c",
+  "results/extension/receipts/BR.json.gz": "92b833c5c2f0788422e7efe5c6ba60790e8b37e4b0013023c44cde100d37aad0",
+  "results/extension/receipts/BY.json.gz": "c4b523e2884386b53c51b8e64b0a7abdaa3d41d5b1e5ec40780c0054672ecb55",
+  "results/extension/receipts/CD.json.gz": "44c37fc0bdd0ad79e9bde0ab2a036834285e199792535be350857c502fc47f45",
+  "results/extension/receipts/CM.json.gz": "0ee39b5f8889420ad3754f4312d9a38147ffd96c50e6d0be088182742efdf741",
+  "results/extension/receipts/CN.json.gz": "e7a76da99d592da60562f85ea153aedbd342d0eb3cdf269e8c032bc18dfead36",
+  "results/extension/receipts/CU.json.gz": "e6eae77b432b37eb6ea8581cbad6d985bed8d4209b5653aae86b9d6515bc3384",
+  "results/extension/receipts/DZ.json.gz": "6c854fc387a6c69a90704cfaf74130a58a5ebf29ece6c7b2e75a8f04b8ad4178",
+  "results/extension/receipts/EC.json.gz": "78a966b797f5d871efeb15ef005a1775120173c52fea86759935de19953a4b99",
+  "results/extension/receipts/EG.json.gz": "4e3ab76ad5f32ff39a1c5f87c5686b970f60212f91b1db00e4effd25cabf0498",
+  "results/extension/receipts/ES.json.gz": "49b49bf42ccddd212d443376de69c9cb99faefc715bbae1f85076a1461d4eb0e",
+  "results/extension/receipts/ET.json.gz": "4cd36383431cc57a6510960b0f40c45a89e91db930f5f5092e9d657b6b1576db",
+  "results/extension/receipts/GA.json.gz": "57b659d73faa8ae26486e1cf84cb2dae7e71fb91725b1c00f2036d27f43b81a3",
+  "results/extension/receipts/GB.json.gz": "60c7b7285a821b84d08d056483f6473b2fd4264b86392ac5ff58f5ae73e4a1ff",
+  "results/extension/receipts/GN.json.gz": "d447d0eaace7130e5c5fef6bccea77c384316c64c4d72d12445a1353ebe493c8",
+  "results/extension/receipts/GQ.json.gz": "3d9c0a4b3197160dc89afdac6e4ccc094e9f523844ee0014690978caf54c12ad",
+  "results/extension/receipts/HK.json.gz": "6b4647728856caa7d4f8fa8e750e1e4ed99dff7162ad7af0fa72cb40bc1d62f8",
+  "results/extension/receipts/ID.json.gz": "eda9d85c71e378ba957fe8a9bc531b06ef776cfa62b60c894591b9ef98784506",
+  "results/extension/receipts/IN.json.gz": "84a7eb13f302e2f282b0a8760d73be1d303606ea14fc85f06a27f1fc9eb20b69",
+  "results/extension/receipts/IQ.json.gz": "fb86abb5ba7aca7d595eeed5ec4da65b6d6b44e53f22bcbf33d9c5c61a7c8127",
+  "results/extension/receipts/IR.json.gz": "6d5c8b07b9d21a32df9ed527bf62d65aea66d9157a003ff8e03676a2f7f4fa4d",
+  "results/extension/receipts/IT.json.gz": "24a574120d2030c2853767459bf1a19cd49d7d50a32a963c7a2f455e324fc542",
+  "results/extension/receipts/JO.json.gz": "718640238c6246f1b7f1cd12f2faf1f028785d0723540823444e0ce2e8f7a704",
+  "results/extension/receipts/KE.json.gz": "a5b95cdba4a28bade7babe776f6d227f3b741ae5e7d08162dcf4b6e01de52050",
+  "results/extension/receipts/KG.json.gz": "5638f425fae6a98484c21f711b25804142e709fa6fca13e0d4c7bf3345f249f3",
+  "results/extension/receipts/KH.json.gz": "58662e793ddfa15fa543bca47c8a099b6a904fdfde1801b5d597e20ffeb9ba5b",
+  "results/extension/receipts/LB.json.gz": "b3c271919121639620117cb7c12c99e7bc6888d8ada0ea563f86c830d80726af",
+  "results/extension/receipts/LK.json.gz": "641499e892d00f5491946dd80708d24eae2babb7c07592a80aad82e3e187d471",
+  "results/extension/receipts/LY.json.gz": "0b52e9e62796468c46ffff1481105d9dae010a2e6b347959e3f5ce33fbfb812f",
+  "results/extension/receipts/MA.json.gz": "073da429d77b52aca8695e735cd584e1c3116fa0eae1fa85f826d4e2c7c972bd",
+  "results/extension/receipts/ML.json.gz": "e446c3c76be35ac82fadb41ea7d1f023558a8fbeac4036bb82cb8ca3951ab5c0",
+  "results/extension/receipts/MM.json.gz": "faa493375a9266b1f9eb8dfb383dd69633d4af87855d4b19ceff8a6142d48cb6",
+  "results/extension/receipts/MU.json.gz": "c586201100c5965108c07203d71187569bc3d5f17f1ecb003ee97a39782e9281",
+  "results/extension/receipts/MY.json.gz": "7d0c5d3f8667474822b795f65f110fe2e9b75956f52c2521b718163adc14fc87",
+  "results/extension/receipts/NG.json.gz": "ebc7a8049668ce9d1654ca18d6d30a4e6910c83fadb33b70c98d20089bf432e1",
+  "results/extension/receipts/NP.json.gz": "a1a8b0e11c910e85e4c55b61f8ec9fb5454602e0e543b8d0567d146fc61a52b9",
+  "results/extension/receipts/OM.json.gz": "aa30c39dd373653bb4e5420f9bab2aeab0bbaede952e95378e2e22b62b3b8f0a",
+  "results/extension/receipts/PH.json.gz": "087f28850b62aafae6f5faf06225d420a99f9f2e81f043d693bf398ab130ac3e",
+  "results/extension/receipts/PK.json.gz": "4cd96fb31f4ff4f7aa6bed3296b29f7af3a77c4a338ffef0f64dba994b0e6d46",
+  "results/extension/receipts/QA.json.gz": "eb2a3605f10b7520cb6402329f3f552ac7f6920af8ac69b07ff84e1195c542b5",
+  "results/extension/receipts/RU.json.gz": "de83f06b5803a75313e7e0902b084001581cc3b3f3ee58e98c0f12d3d6bd5a4f",
+  "results/extension/receipts/SA.json.gz": "4704a85703e08e6c0a8d884764ac24de7d71fceb9d69d0ee2350cb97603f3e15",
+  "results/extension/receipts/SD.json.gz": "26b239f2322117c1924db0bf00685eb35f27d46c3c8008bd70bde8597aa7accc",
+  "results/extension/receipts/SN.json.gz": "60c124a4bf3049a15758c058c405d13cf367f287e7041e19a7dd12176d6bff0d",
+  "results/extension/receipts/SO.json.gz": "c3f1b6453bd09db6bb3b243a2028cba7a28ca797fec6159ab54c61846a3767a4",
+  "results/extension/receipts/SR.json.gz": "ee72e46f601a6c51637c908918fa5717e51a0f3111a8bc6f2e27196da5542b06",
+  "results/extension/receipts/SS.json.gz": "5eb919a412679c16683b254a639b5161d4716a42956442ebc89840c371308e6c",
+  "results/extension/receipts/SZ.json.gz": "60ef27c21c165bbdb785f157e5dd4a4acc239dd3701e7bc4e45c93734f26ad56",
+  "results/extension/receipts/TD.json.gz": "6a8ac1be94a23166071be153740dd29076b65109fe6a7527ab594bf9710cd8ac",
+  "results/extension/receipts/TG.json.gz": "ce5824a32691b1c331baa4cd2c14637c8d5fcb1dfb2e5b3f1c43f76cbafe5bc1",
+  "results/extension/receipts/TH.json.gz": "aa293b84f601a771178ef15e9d0c73c581eba8e47450643ed5ca397f27e50457",
+  "results/extension/receipts/TJ.json.gz": "634b8275321fadfe214290c0f9e1582ee391b751e138b5adbd8a25d69c2007e0",
+  "results/extension/receipts/TN.json.gz": "b434a6a883f91b4f82e1072a6739a355d2e50b47bde8709f126ba1caf57294e7",
+  "results/extension/receipts/TR.json.gz": "9df374e336b0dafa009951ba8a96a4089343d8347eef46b8a50ac0ed2a752153",
+  "results/extension/receipts/TZ.json.gz": "78fae972f3321dc4b8b0c1074598b6b9830c74347cf131657518065dc6088519",
+  "results/extension/receipts/UA.json.gz": "06bbc0b256b88c1f0a9b0f743bef7aa1c81856f2702b2e125c9e41141fb4d99c",
+  "results/extension/receipts/UG.json.gz": "a8ad57c31298a49646536f363870652c974f7afb0c8a51e8af35f58393afa318",
+  "results/extension/receipts/UZ.json.gz": "3871e55fd5892f496c9133e07d69dbac7c6e68abb883a47b1a46ee159df02e0a",
+  "results/extension/receipts/VE.json.gz": "81b98da2b5658401390d7fc74c4d0d0c55e88af18965efa9f58e7ca5c6ed0fb7",
+  "results/extension/receipts/VN.json.gz": "8ae91885d68faab831faa29b84ac4311dc8665160b066ee84abacae22a5e5d10",
+  "results/extension/receipts/YE.json.gz": "495a083357e91fc648304a586c03bfebf504a92bcad6aea49865c4b34614795b",
+  "results/extension/receipts/ZM.json.gz": "4a187ee885424856e654b2d5e37665fe8d6cb7c0e29695b2c94d36fd128ba09d",
+  "results/extension/receipts/ZW.json.gz": "4bfedcb3b3447cfd8e6e488fab2dbfcb2f571052a60562b8653370e061d1ff6b"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "pinned upstream inputs match environment/inputs.sha256",
+   "ok": true,
+   "detail": "222 of 222 files match"
+  },
+  {
+   "name": "sealed protocol, runner and producer code unchanged (results/freeze.json)",
+   "ok": true,
+   "detail": "20 of 20 sealed files match"
+  },
+  {
+   "name": "cohort: parameter files minus AZ, KZ, TM, alphabetical",
+   "ok": true,
+   "detail": "72 parameter files, 69 cohort countries; countries.json, countries_run, spike files, receipts and progress.jsonl all list the same 69 in order"
+  },
+  {
+   "name": "development slice AZ, KZ, TM absent from every output",
+   "ok": true,
+   "detail": "present: []"
+  },
+  {
+   "name": "Community.csv has one row per distinct country and start date",
+   "ok": true,
+   "detail": "399 rows, 399 distinct (country, start date) pairs"
+  },
+  {
+   "name": "eligible event set: Community.csv rows of cohort countries from series index w to 2024-12-31",
+   "ok": true,
+   "detail": "recomputed 371 events, events.json has 371 rows, 371 distinct; missing [], extra []"
+  },
+  {
+   "name": "events.json rows in cohort order, start date ascending",
+   "ok": true,
+   "detail": "positional comparison of keys"
+  },
+  {
+   "name": "every CenAlert alert starts inside its country's scoring period",
+   "ok": true,
+   "detail": "outside: {}"
+  },
+  {
+   "name": "each event's recall recomputed for both arms (|alert start - event start| <= 6 days)",
+   "ok": true,
+   "detail": "371 of 371 events agree"
+  },
+  {
+   "name": "per-country table recomputed (window, z, days scored, zero share, alerts, events, hits)",
+   "ok": true,
+   "detail": "69 countries x 13 fields"
+  },
+  {
+   "name": "control alert selection recomputed in all 69 countries (protocol asks for at least 5)",
+   "ok": true,
+   "detail": "budget N = CenAlert's alert count; fewer-than-N branch in 9 countries: DZ 32 of 57, ES 13 of 18, ET 18 of 27, HK 10 of 11, IR 20 of 22, KG 4 of 6, NP 8 of 21, UG 4 of 6, VN 27 of 28"
+  },
+  {
+   "name": "rotation tables: offset 0 reproduces each country's observed hits",
+   "ok": true,
+   "detail": "69 countries, both arms"
+  },
+  {
+   "name": "summary counts recomputed exactly",
+   "ok": true,
+   "detail": "21 of 21 counts agree"
+  },
+  {
+   "name": "summary recall_difference",
+   "ok": true,
+   "detail": "recomputed 0.04582210242587601, reported 0.04582210242587601, tolerance 1e-12"
+  },
+  {
+   "name": "summary cenalert_recall",
+   "ok": true,
+   "detail": "recomputed 0.3665768194070081, reported 0.3665768194070081, tolerance 1e-12"
+  },
+  {
+   "name": "summary control_recall",
+   "ok": true,
+   "detail": "recomputed 0.32075471698113206, reported 0.32075471698113206, tolerance 1e-12"
+  },
+  {
+   "name": "summary discordant_rate",
+   "ok": true,
+   "detail": "recomputed 0.07277628032345014, reported 0.07277628032345014, tolerance 1e-12"
+  },
+  {
+   "name": "summary mcnemar_exact_p",
+   "ok": true,
+   "detail": "recomputed 0.0015137195587158203, reported 0.0015137195587158203, tolerance 1e-12"
+  },
+  {
+   "name": "summary sparse_difference",
+   "ok": true,
+   "detail": "recomputed 0.05405405405405406, reported 0.05405405405405406, tolerance 1e-12"
+  },
+  {
+   "name": "summary dense_difference",
+   "ok": true,
+   "detail": "recomputed 0.04035874439461883, reported 0.04035874439461883, tolerance 1e-12"
+  },
+  {
+   "name": "summary margin",
+   "ok": true,
+   "detail": "recomputed 0.07, reported 0.07, tolerance 1e-12"
+  },
+  {
+   "name": "primary endpoint D = (CenAlert-only - control-only) / eligible events",
+   "ok": true,
+   "detail": "recomputed 0.04582210242587601, reported 0.04582210242587601, tolerance 1e-12"
+  },
+  {
+   "name": "summary cenalert_chance_hits_expected (mean over all rotations)",
+   "ok": true,
+   "detail": "recomputed 14.601955963522471, reported 14.601955963522473, tolerance 1e-09; equal to 1e-12"
+  },
+  {
+   "name": "summary control_chance_hits_expected (mean over all rotations)",
+   "ok": true,
+   "detail": "recomputed 13.745487343757725, reported 13.745487343757725, tolerance 1e-09; equal to 1e-12"
+  },
+  {
+   "name": "summary cenalert_null_95th (own 10,000 null draws)",
+   "ok": true,
+   "detail": "recomputed 23.0, reported 23.0, tolerance 1.0; equal to 1e-12"
+  },
+  {
+   "name": "summary control_null_95th (own 10,000 null draws)",
+   "ok": true,
+   "detail": "recomputed 22.0, reported 22.0, tolerance 1.0; equal to 1e-12"
+  },
+  {
+   "name": "summary cenalert_null_p (own 10,000 null draws)",
+   "ok": true,
+   "detail": "recomputed 9.999000099990002e-05, reported 9.999000099990002e-05, tolerance 1e-12"
+  },
+  {
+   "name": "summary control_null_p (own 10,000 null draws)",
+   "ok": true,
+   "detail": "recomputed 9.999000099990002e-05, reported 9.999000099990002e-05, tolerance 1e-12"
+  },
+  {
+   "name": "D interval lower bound (own country bootstrap)",
+   "ok": true,
+   "detail": "recomputed 0.015772249683300626, reported 0.015772249683300626, tolerance 0.003; equal to 1e-12"
+  },
+  {
+   "name": "D interval upper bound (own country bootstrap)",
+   "ok": true,
+   "detail": "recomputed 0.07719472522365514, reported 0.07719472522365514, tolerance 0.003; equal to 1e-12"
+  },
+  {
+   "name": "sparse D interval lower bound (own country bootstrap)",
+   "ok": true,
+   "detail": "recomputed 0.015148667122351335, reported 0.015148667122351335, tolerance 0.005; equal to 1e-12"
+  },
+  {
+   "name": "sparse D interval upper bound (own country bootstrap)",
+   "ok": true,
+   "detail": "recomputed 0.0967741935483871, reported 0.0967741935483871, tolerance 0.005; equal to 1e-12"
+  },
+  {
+   "name": "dense D interval lower bound (own country bootstrap)",
+   "ok": true,
+   "detail": "recomputed 0.0, reported 0.0, tolerance 0.005; equal to 1e-12"
+  },
+  {
+   "name": "dense D interval upper bound (own country bootstrap)",
+   "ok": true,
+   "detail": "recomputed 0.08583690987124463, reported 0.08583690987124463, tolerance 0.005; equal to 1e-12"
+  },
+  {
+   "name": "decision recomputed from the protocol's ordered rules",
+   "ok": true,
+   "detail": "recomputed 'CenAlert higher', reported 'CenAlert higher'"
+  },
+  {
+   "name": "no failed countries",
+   "ok": true,
+   "detail": "runner exit 0"
+  },
+  {
+   "name": "results/extension-run.json repeats the runner record (sha256 kept), lists existing outputs, copies summary.json",
+   "ok": true,
+   "detail": "runner record sha256 85b1e0de6223; 73 outputs, 69 receipts; 9 primary_result fields compared"
+  },
+  {
+   "name": "identity: events.json flags sum to the reported hits",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: hits = both + only, per arm",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: recall difference equals D",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: summary totals equal the sums over countries.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: events.json rows equal the summary event count",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: sparse plus dense equals the cohort",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: control never exceeds CenAlert's budget",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipts: exit 0, no stderr, pinned input hashes, spike count equals the spike file",
+   "ok": true,
+   "detail": "69 of 69 receipts agree"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: CenAlert hit flags shifted one row against the event keys (totals unchanged)",
+   "rejected": true,
+   "failed_checks": [
+    "each event's recall recomputed for both arms (|alert start - event start| <= 6 days)",
+    "identity: hits = both + only, per arm"
+   ]
+  },
+  {
+   "name": "reorder: spike files of two countries swapped",
+   "rejected": true,
+   "failed_checks": [
+    "per-country table recomputed (window, z, days scored, zero share, alerts, events, hits)",
+    "control alert selection recomputed in all 69 countries (protocol asks for at least 5)",
+    "summary cenalert_chance_hits_expected (mean over all rotations)",
+    "summary control_chance_hits_expected (mean over all rotations)",
+    "receipts: exit 0, no stderr, pinned input hashes, spike count equals the spike file"
+   ]
+  },
+  {
+   "name": "score change: one recalling CenAlert alert moved 7 days later",
+   "rejected": true,
+   "failed_checks": [
+    "each event's recall recomputed for both arms (|alert start - event start| <= 6 days)",
+    "per-country table recomputed (window, z, days scored, zero share, alerts, events, hits)",
+    "summary counts recomputed exactly",
+    "summary recall_difference",
+    "summary cenalert_recall",
+    "summary discordant_rate",
+    "summary mcnemar_exact_p",
+    "summary dense_difference",
+    "primary endpoint D = (CenAlert-only - control-only) / eligible events"
+   ],
+   "detail": "event BD 2021-03-26: CenAlert hit recomputed as False after the move (was true)"
+  },
+  {
+   "name": "score change: summary D raised by 0.001",
+   "rejected": true,
+   "failed_checks": [
+    "summary recall_difference",
+    "primary endpoint D = (CenAlert-only - control-only) / eligible events",
+    "results/extension-run.json repeats the runner record (sha256 kept), lists existing outputs, copies summary.json",
+    "identity: recall difference equals D"
+   ]
+  },
+  {
+   "name": "score change: control alert count of a shortfall country raised to CenAlert's budget",
+   "rejected": true,
+   "failed_checks": [
+    "per-country table recomputed (window, z, days scored, zero share, alerts, events, hits)",
+    "control alert selection recomputed in all 69 countries (protocol asks for at least 5)",
+    "summary counts recomputed exactly"
+   ]
+  },
+  {
+   "name": "membership change: one unrecalled eligible event dropped, counts and D adjusted to match",
+   "rejected": true,
+   "failed_checks": [
+    "eligible event set: Community.csv rows of cohort countries from series index w to 2024-12-31",
+    "events.json rows in cohort order, start date ascending",
+    "each event's recall recomputed for both arms (|alert start - event start| <= 6 days)",
+    "per-country table recomputed (window, z, days scored, zero share, alerts, events, hits)",
+    "summary counts recomputed exactly",
+    "summary recall_difference",
+    "summary cenalert_recall",
+    "summary control_recall",
+    "primary endpoint D = (CenAlert-only - control-only) / eligible events",
+    "results/extension-run.json repeats the runner record (sha256 kept), lists existing outputs, copies summary.json",
+    "identity: sparse plus dense equals the cohort"
+   ]
+  },
+  {
+   "name": "membership change: development-slice country AZ added to countries.json",
+   "rejected": true,
+   "failed_checks": [
+    "cohort: parameter files minus AZ, KZ, TM, alphabetical",
+    "development slice AZ, KZ, TM absent from every output",
+    "identity: summary totals equal the sums over countries.json"
+   ]
+  },
+  {
+   "name": "label flip: one CenAlert-only hit flipped to a miss, every count and D adjusted to match",
+   "rejected": true,
+   "failed_checks": [
+    "each event's recall recomputed for both arms (|alert start - event start| <= 6 days)",
+    "per-country table recomputed (window, z, days scored, zero share, alerts, events, hits)",
+    "summary counts recomputed exactly",
+    "summary recall_difference",
+    "summary cenalert_recall",
+    "summary discordant_rate",
+    "primary endpoint D = (CenAlert-only - control-only) / eligible events",
+    "results/extension-run.json repeats the runner record (sha256 kept), lists existing outputs, copies summary.json"
+   ]
+  },
+  {
+   "name": "label flip: one control miss flipped to a hit",
+   "rejected": true,
+   "failed_checks": [
+    "each event's recall recomputed for both arms (|alert start - event start| <= 6 days)",
+    "identity: events.json flags sum to the reported hits"
+   ]
+  },
+  {
+   "name": "label flip: decision changed from 'CenAlert higher' to 'tie'",
+   "rejected": true,
+   "failed_checks": [
+    "decision recomputed from the protocol's ordered rules",
+    "results/extension-run.json repeats the runner record (sha256 kept), lists existing outputs, copies summary.json"
+   ]
+  },
+  {
+   "name": "label flip: one sparse country relabelled dense, split counts adjusted to match",
+   "rejected": true,
+   "failed_checks": [
+    "per-country table recomputed (window, z, days scored, zero share, alerts, events, hits)",
+    "summary counts recomputed exactly"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.04582210242587601,
+  "primary_endpoint_terms": {
+   "cenalert_only": 22,
+   "control_only": 5,
+   "eligible_events": 371
+  },
+  "difference_ci95_own_bootstrap": [
+   0.015772249683300626,
+   0.07719472522365514
+  ],
+  "difference_ci95_exact_replay": [
+   "one integers call of shape (draws, countries)",
+   "one integers call per draw",
+   "one choice call of shape (draws, countries)"
+  ],
+  "difference_ci95_replays": {
+   "one integers call of shape (draws, countries)": [
+    0.015772249683300626,
+    0.07719472522365514
+   ],
+   "one integers call per draw": [
+    0.015772249683300626,
+    0.07719472522365514
+   ],
+   "one choice call of shape (draws, countries)": [
+    0.015772249683300626,
+    0.07719472522365514
+   ]
+  },
+  "decision": "CenAlert higher",
+  "cenalert_hits": 136,
+  "control_hits": 119,
+  "cenalert_alerts": 758,
+  "control_alerts": 698,
+  "mcnemar_exact_p": 0.0015137195587158203,
+  "chance_hits_expected": [
+   14.601955963522471,
+   13.745487343757725
+  ],
+  "null_95th_own_draws": [
+   23.0,
+   22.0
+  ],
+  "null_p_own_draws": [
+   9.999000099990002e-05,
+   9.999000099990002e-05
+  ],
+  "hits_1day": [
+   98,
+   91
+  ],
+  "alerts_near_any_community_event": [
+   114,
+   105
+  ],
+  "alerts_near_eligible_event_only": [
+   114,
+   105
+  ],
+  "sparse": [
+   44,
+   148,
+   0.05405405405405406,
+   [
+    0.015148667122351335,
+    0.0967741935483871
+   ]
+  ],
+  "dense": [
+   25,
+   223,
+   0.04035874439461883,
+   [
+    0.0,
+    0.08583690987124463
+   ]
+  ],
+  "control_shortfall_countries": {
+   "DZ": [
+    32,
+    57
+   ],
+   "ES": [
+    13,
+    18
+   ],
+   "ET": [
+    18,
+    27
+   ],
+   "HK": [
+    10,
+    11
+   ],
+   "IR": [
+    20,
+    22
+   ],
+   "KG": [
+    4,
+    6
+   ],
+   "NP": [
+    8,
+    21
+   ],
+   "UG": [
+    4,
+    6
+   ],
+   "VN": [
+    27,
+    28
+   ]
+  }
+ },
+ "tolerances": {
+  "exact": 1e-12,
+  "D interval bounds": 0.003,
+  "subset interval bounds": 0.005,
+  "rotation expectation": 1e-09,
+  "null 95th percentile": 1.0
+ },
+ "not_validated": [
+  "the upstream CenAlert detector itself (PROTOCOL.md: covered only by the development-slice fidelity check)"
+ ]
+}
