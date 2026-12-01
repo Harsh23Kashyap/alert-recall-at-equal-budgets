@@ -110,7 +110,7 @@ Score key: scientific value /30, centrality to the professor /25, headroom for a
 
 ## Winner and why
 
-Chosen paper: CenAlert (candidate 3, total 90 of 100). It is the only candidate that passes all six gates and is led by Ensafi as senior author. Its primary experiment runs offline from data the authors already published, with pip-installable Python and nothing sent to any host we do not own. CenRL (73) also passes, but Ensafi is fourth of five authors there, and its real-world half cannot be run under the package rule. Harsh's sheet paper 1 (DPI fingerprinting) has the highest scientific value of the ten (28 of 30) but needs active probing and a Linux raw-socket testbed, and its repository has no license.
+Chosen paper: CenAlert (candidate 3, total 90 of 100). It is the only candidate that passes all six gates and is led by Ensafi as senior author. Its primary experiment runs offline from data the authors already published, with pip-installable Python and nothing sent to any host we do not own. CenRL (73) also passes, but Ensafi is fourth of five authors there, and its real-world half cannot be run under the package rule. the initial candidate list paper 1 (DPI fingerprinting) has the highest scientific value of the ten (28 of 30) but needs active probing and a Linux raw-socket testbed, and its repository has no license.
 
 Headroom that CenAlert leaves open, kept as candidates for the gap stage and not yet tested:
 
