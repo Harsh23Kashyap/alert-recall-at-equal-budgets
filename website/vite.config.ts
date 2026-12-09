@@ -1,6 +1,6 @@
 import { defineConfig } from "vite";
 
-// SITE_BASE is the path the host serves the site under; Codex sets it at deploy time.
+// SITE_BASE is the path served by the host.
 const base = process.env.SITE_BASE ?? "./";
 // Hosts serve 404.html at any depth, where a relative link resolves to the missing folder, so its home link
 // is SITE_BASE when that is absolute and the server root otherwise.
